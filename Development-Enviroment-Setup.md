@@ -59,3 +59,7 @@ PgAdmin can be used to inspect the PostgreSQL database,
 
 8. `Username` and `Password` is the `SINGADRIVE_POSTGRES_USERNAME` and `SINGADRIVE_POSTGRES_PASSWORD` set in your environment variable respectively.
 9. Done, the server should be displayed in your PgAdmin4, and you can browse through the database. _(The database name is `melon_brain_db`)_
+
+## User Web Application
+
+See [SingaDrive Web](https://github.com/Juicy-Lemonberry/SingaDrive-Web) repo to see how to setup the user web application.
